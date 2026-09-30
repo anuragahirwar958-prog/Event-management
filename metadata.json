@@ -1,0 +1,6 @@
+{
+  "name": "EventStaff Pro - Event Staff Hiring Platform",
+  "description": "Complete Event Management & Temporary Worker Hiring Platform connecting Event Organizers with verified event staff, OTP check-in verification, real-time applications, and secure payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
